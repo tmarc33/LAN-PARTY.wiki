@@ -13,3 +13,4 @@ O software deve ainda permitir a consulta dos resultados de cada torneio, em tem
 - [Requisitos de Utilizador](Requisitos-de-Utilizador)
 - [Requisitos de Sistema](Requisitos-de-Sistema)
 - [Requisitos Não Funcionais](Requisitos-Não-Funcionais)
+- [User Stories](User-Stories)
